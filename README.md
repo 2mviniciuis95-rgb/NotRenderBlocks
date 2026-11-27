@@ -10,7 +10,7 @@ NotRenderBlocks keeps a configurable render radius around the player. Mining blo
 
 - A render radius that grows when you mine and shrinks as you move.
 - Configurable base radius, mining bonus per block, maximum bonus, and surface depth.
-- A Sodium 0.9.2 integration for the dynamic radius.
+- A Sodium integration for the dynamic radius.
 - A vanilla-renderer option to skip models for deeply buried solid blocks.
 - Client-side only; player and mob rendering stays separate.
 - Press **K** to toggle the mod. Rebind it under **Options > Controls > Key Binds**.
@@ -23,16 +23,6 @@ NotRenderBlocks keeps a configurable render radius around the player. Mining blo
 - Sodium 0.9.2 was used to validate the Sodium integration. Other versions are not guaranteed.
 
 Surface-depth culling uses Minecraft's vanilla block renderer and may not apply while Sodium handles chunk rendering. The effective radius is also limited by loaded chunks and the render-distance setting. Performance varies by world and hardware.
-
-## Build
-
-On Windows, run:
-
-```powershell
-./gradlew.bat build
-```
-
-The release JAR is written to `outputs/NotRenderBlocks-1.0.0-mc26.2-fabric.jar`.
 
 ## License
 
