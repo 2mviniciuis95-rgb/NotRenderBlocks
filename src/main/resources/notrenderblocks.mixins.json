@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.notrenderblocks.mixin",
+  "plugin": "com.notrenderblocks.mixin.NotRenderBlocksMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SurfaceDepthMixin", "DynamicRadiusMixin", "SodiumDynamicRadiusMixin", "MiningRadiusMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
